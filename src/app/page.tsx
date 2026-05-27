@@ -169,7 +169,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "BrewDog",        "Rhinegeist",        "Fat Head's Brewery",        "Jackie O's Brewery",        "Seventh Son",        "Columbus Brewing Co.",        "MadTree Brewing",        "Platform Beer Co."]}
+        "BrewDog",        "Rhinegeist",        ""Fat Head's Brewery",        "Jackie O's Brewery",        "Seventh Son",        "Columbus Brewing Co.",        "MadTree Brewing",        "Platform Beer Co."]}
       title="Proudly Featuring the Best in Craft"
       description="From Ohio's innovative breweries to world-renowned labels, our selection showcases the finest in craft beer and wine. Discover new favorites and timeless classics."
       showCard={true}
